@@ -1,14 +1,20 @@
-# AlgerMusicPlayer-Mobile
-AlgerMusicPlayer（web版）移动端
+**AlgerMusicPlayer-Mobile**  
+基于 [AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) Web 端，通过 Capacitor 打包生成 iOS（IPA）与 Android（APK）移动端安装包。
 
-基于 [AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) Web 端，使用 Capacitor 构建的 iOS/Android 安装包（IPA/APK）
+---
 
-### 使用说明
+### 使用须知
 
-1. **音源设置**
-    - 仅支持lx-music音源
-    - 如遇连接问题，请尝试更换不同的音源脚本
-2. **内嵌NeteaseCloudMusicApi**
-   - 包比较大
-3. **安装**
-   - ios需自行签名安装
+1. **音源支持**  
+   - 仅兼容 `lx-music` 音源脚本。  
+   - 若遇到连接异常，建议尝试更换不同的音源脚本以解决。
+
+2. **内置服务**  
+   - 已集成 `NeteaseCloudMusicApi`，因此安装包体积较大，请预留足够存储空间。
+
+3. **安装说明**  
+   - iOS 设备需自行签名后方可安装（如使用 AltStore、爱思助手等工具）。  
+   - Android 设备正常安装 APK 即可。
+
+---
+
